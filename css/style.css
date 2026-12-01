@@ -1,0 +1,120 @@
+/* ===== Sweet Crumbs Home Bakery - Custom Styles ===== */
+:root {
+  --brown: #5d3a1a;
+  --pink: #e76f8a;
+  --cream: #fff8f0;
+  --peach: #f7d9c4;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--cream);
+  color: #3b2a1e;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Navbar */
+.navbar { background-color: var(--brown); }
+.navbar-brand { font-size: 1.5rem; font-weight: bold; }
+.navbar .nav-link { color: #f5e6d8 !important; }
+.navbar .nav-link:hover,
+.navbar .nav-link.active { color: #ffc4d1 !important; }
+
+/* Buttons */
+.btn-bakery {
+  background-color: var(--pink);
+  color: #fff;
+  border: none;
+}
+.btn-bakery:hover { background-color: #d4566f; color: #fff; }
+.btn-outline-bakery {
+  border: 2px solid var(--brown);
+  color: var(--brown);
+}
+.btn-outline-bakery:hover { background-color: var(--brown); color: #fff; }
+
+/* Hero section */
+.hero {
+  background: linear-gradient(135deg, var(--peach), #ffe5ec);
+  padding: 70px 0;
+}
+.hero h1 { font-size: 3rem; color: var(--brown); }
+.hero img { max-height: 340px; border-radius: 20px; }
+
+/* Page header (inner pages) */
+.page-header {
+  background: linear-gradient(135deg, var(--brown), #8d5524);
+  color: #fff;
+  padding: 50px 0;
+  text-align: center;
+}
+
+.section-title { color: var(--brown); margin-bottom: 10px; }
+.section-line {
+  width: 70px; height: 4px; background: var(--pink);
+  margin: 0 auto 35px; border-radius: 2px;
+}
+
+/* Product cards */
+.product-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform .3s, box-shadow .3s;
+}
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(93, 58, 26, .2);
+}
+.product-card img { height: 200px; object-fit: cover; }
+.price { color: var(--pink); font-weight: bold; font-size: 1.2rem; }
+
+/* Feature boxes */
+.feature-box {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px 20px;
+  height: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .05);
+}
+.feature-box i { font-size: 2.5rem; color: var(--pink); }
+
+/* Testimonials */
+.testimonial {
+  background: #fff;
+  border-left: 5px solid var(--pink);
+  border-radius: 10px;
+  padding: 20px;
+  height: 100%;
+}
+.stars { color: #f4a261; }
+
+/* Menu filter buttons */
+.filter-btn.active { background-color: var(--brown); color: #fff; }
+
+/* Cart badge */
+.cart-badge { font-size: .7rem; }
+
+/* Forms */
+.form-box {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, .06);
+}
+
+/* Footer */
+footer { background-color: #3b2412; color: #e8d5c4; }
+footer a { color: #ffc4d1; text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+
+/* Toast */
+.toast-container { z-index: 2000; }
+
+@media (max-width: 768px) {
+  .hero h1 { font-size: 2.2rem; }
+  .hero { text-align: center; }
+}

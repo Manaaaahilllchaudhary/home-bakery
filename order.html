@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order | Sweet Crumbs Home Bakery</title>
+  <!-- Bootstrap & Icons (local files - offline) -->
+  <link rel="stylesheet" href="lib/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="lib/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><i class="bi bi-cake2"></i> Sweet Crumbs</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link active" href="order.html">Order</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-bakery position-relative" href="order.html">
+              <i class="bi bi-cart3"></i> Cart
+              <span id="cartCount" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning text-dark cart-badge">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Page Header ===== -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Place Your Order</h1>
+      <p class="lead mb-0">Review your cart and fill in your details</p>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Cart -->
+        <div class="col-lg-7">
+          <div class="form-box">
+            <h4 class="section-title"><i class="bi bi-cart3"></i> Your Cart</h4>
+            <div class="table-responsive">
+              <table class="table align-middle">
+                <thead>
+                  <tr><th>Item</th><th>Price</th><th>Qty</th><th>Total</th><th></th></tr>
+                </thead>
+                <tbody id="cartBody"></tbody>
+              </table>
+            </div>
+            <ul class="list-group">
+              <li class="list-group-item d-flex justify-content-between">Subtotal <span id="subtotal">Rs. 0</span></li>
+              <li class="list-group-item d-flex justify-content-between">Delivery Charges <span id="delivery">Rs. 0</span></li>
+              <li class="list-group-item d-flex justify-content-between fw-bold">Grand Total <span id="grandTotal" class="price">Rs. 0</span></li>
+            </ul>
+            <a href="menu.html" class="btn btn-outline-bakery mt-3"><i class="bi bi-plus"></i> Add More Items</a>
+          </div>
+        </div>
+
+        <!-- Order form -->
+        <div class="col-lg-5">
+          <div class="form-box">
+            <h4 class="section-title"><i class="bi bi-person-lines-fill"></i> Your Details</h4>
+            <form id="orderForm" novalidate>
+              <div class="mb-3">
+                <label for="custName" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="custName" required minlength="3">
+                <div class="invalid-feedback">Please enter your name (at least 3 letters).</div>
+              </div>
+              <div class="mb-3">
+                <label for="custPhone" class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" id="custPhone" placeholder="03001234567" pattern="03[0-9]{9}" required>
+                <div class="invalid-feedback">Enter a valid number like 03001234567.</div>
+              </div>
+              <div class="mb-3">
+                <label for="custAddress" class="form-label">Delivery Address</label>
+                <textarea class="form-control" id="custAddress" rows="2" required></textarea>
+                <div class="invalid-feedback">Please enter your address.</div>
+              </div>
+              <div class="mb-3">
+                <label for="deliveryDate" class="form-label">Delivery Date</label>
+                <input type="date" class="form-control" id="deliveryDate" required>
+                <div class="invalid-feedback">Please select a delivery date.</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label d-block">Payment Method</label>
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="payment" id="cod" value="Cash on Delivery" checked>
+                  <label class="form-check-label" for="cod">Cash on Delivery</label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="payment" id="jazz" value="JazzCash / Easypaisa">
+                  <label class="form-check-label" for="jazz">JazzCash / Easypaisa</label>
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="custNotes" class="form-label">Special Instructions (optional)</label>
+                <textarea class="form-control" id="custNotes" rows="2" placeholder="e.g. Write 'Happy Birthday Ali' on cake"></textarea>
+              </div>
+              <button type="submit" class="btn btn-bakery w-100 btn-lg"><i class="bi bi-check2-circle"></i> Confirm Order</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Modal -->
+  <div class="modal fade" id="successModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content text-center p-4">
+        <i class="bi bi-check-circle-fill text-success" style="font-size: 4rem;"></i>
+        <h3 class="mt-2">Order Placed!</h3>
+        <p>Thank you <strong id="orderName"></strong>! Your order number is <strong id="orderNumber"></strong>.</p>
+        <p class="text-muted">It will be delivered on <span id="orderDate"></span>. We will call you to confirm.</p>
+        <a href="index.html" class="btn btn-bakery">Back to Home</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <footer class="pt-5 pb-3 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <h5><i class="bi bi-cake2"></i> Sweet Crumbs</h5>
+          <p class="small">Freshly baked cakes, cookies and breads made with love in our home kitchen.</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled small">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="order.html">Place Order</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Contact</h5>
+          <p class="small mb-1"><i class="bi bi-geo-alt"></i> House 12, Street 5, Lahore</p>
+          <p class="small mb-1"><i class="bi bi-telephone"></i> 0300-1234567</p>
+          <p class="small mb-1"><i class="bi bi-envelope"></i> hello@sweetcrumbs.pk</p>
+          <p class="small"><i class="bi bi-clock"></i> Mon - Sat: 10am - 8pm</p>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center small mb-0">&copy; <span id="year"></span> Sweet Crumbs Home Bakery. Web Technologies Project.</p>
+    </div>
+  </footer>
+
+  <!-- Toast message (Add to cart) -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="cartToast" class="toast align-items-center text-bg-success border-0" role="alert">
+      <div class="d-flex">
+        <div class="toast-body"><i class="bi bi-check-circle"></i> <span id="toastMsg"></span></div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="lib/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

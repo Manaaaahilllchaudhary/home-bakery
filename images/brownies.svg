@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<defs><radialGradient id="g" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#efe2d6"/></radialGradient></defs>
+<rect width="400" height="300" fill="url(#g)"/>
+<ellipse cx="200" cy="262" rx="150" ry="18" fill="#000" opacity=".08"/>
+<rect x="100" y="120" width="95" height="65" rx="8" fill="#4a2c17"/><rect x="100" y="120" width="95" height="14" rx="6" fill="#2d1a0c"/><circle cx="130" cy="158" r="5" fill="#d4a373"/><circle cx="162" cy="166" r="5" fill="#d4a373"/><rect x="205" y="120" width="95" height="65" rx="8" fill="#4a2c17"/><rect x="205" y="120" width="95" height="14" rx="6" fill="#2d1a0c"/><circle cx="235" cy="158" r="5" fill="#d4a373"/><circle cx="267" cy="166" r="5" fill="#d4a373"/><rect x="150" y="185" width="95" height="65" rx="8" fill="#4a2c17"/><rect x="150" y="185" width="95" height="14" rx="6" fill="#2d1a0c"/><circle cx="180" cy="223" r="5" fill="#d4a373"/><circle cx="212" cy="231" r="5" fill="#d4a373"/></svg>

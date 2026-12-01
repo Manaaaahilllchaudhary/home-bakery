@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Sweet Crumbs Home Bakery</title>
+  <!-- Bootstrap & Icons (local files - offline) -->
+  <link rel="stylesheet" href="lib/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="lib/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><i class="bi bi-cake2"></i> Sweet Crumbs</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="order.html">Order</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-bakery position-relative" href="order.html">
+              <i class="bi bi-cart3"></i> Cart
+              <span id="cartCount" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning text-dark cart-badge">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <p class="text-uppercase fw-bold" style="color: var(--pink);">Homemade with love</p>
+          <h1>Fresh Cakes &amp; Bakes, Straight From Our Home Kitchen</h1>
+          <p class="lead my-4">Order custom cakes, cupcakes, cookies and fresh bread for birthdays, parties and everyday treats.</p>
+          <a href="menu.html" class="btn btn-bakery btn-lg me-2"><i class="bi bi-bag-heart"></i> View Menu</a>
+          <a href="order.html" class="btn btn-outline-bakery btn-lg">Order Now</a>
+        </div>
+        <div class="col-md-6 text-center mt-4 mt-md-0">
+          <img src="images/hero.svg" class="img-fluid shadow" alt="Cake and cupcake">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Why Choose Us ===== -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center section-title">Why Choose Us?</h2>
+      <div class="section-line"></div>
+      <div class="row g-4 text-center">
+        <div class="col-md-3 col-6">
+          <div class="feature-box"><i class="bi bi-house-heart"></i><h5 class="mt-3">Homemade</h5><p class="small text-muted">Baked in a clean home kitchen, just like mama makes.</p></div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="feature-box"><i class="bi bi-flower1"></i><h5 class="mt-3">Fresh Ingredients</h5><p class="small text-muted">Pure butter, fresh cream and no preservatives.</p></div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="feature-box"><i class="bi bi-palette"></i><h5 class="mt-3">Custom Cakes</h5><p class="small text-muted">Any theme, any flavour, any size for your event.</p></div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="feature-box"><i class="bi bi-truck"></i><h5 class="mt-3">Home Delivery</h5><p class="small text-muted">Delivered fresh to your doorstep across the city.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Best Sellers ===== -->
+  <section class="py-5 bg-white">
+    <div class="container">
+      <h2 class="text-center section-title">Our Best Sellers</h2>
+      <div class="section-line"></div>
+      <div class="row" id="featuredProducts">
+        <!-- JavaScript se products yahan load honge -->
+      </div>
+      <div class="text-center mt-3">
+        <a href="menu.html" class="btn btn-outline-bakery">See Full Menu <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center section-title">What Our Customers Say</h2>
+      <div class="section-line"></div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="testimonial">
+            <div class="stars mb-2"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <p>"The chocolate fudge cake was the star of my son's birthday. Everyone asked where it was from!"</p>
+            <h6 class="mb-0">- Ayesha K.</h6>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial">
+            <div class="stars mb-2"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></div>
+            <p>"Soft, fresh bread every morning. Much better than the supermarket. Highly recommended."</p>
+            <h6 class="mb-0">- Usman R.</h6>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial">
+            <div class="stars mb-2"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <p>"Ordered cupcakes for an office party. On time delivery and beautifully decorated."</p>
+            <h6 class="mb-0">- Sana M.</h6>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Call to Action ===== -->
+  <section class="py-5 text-center" style="background: var(--peach);">
+    <div class="container">
+      <h2 class="section-title">Planning a Party?</h2>
+      <p class="lead">Order your custom cake at least 2 days in advance.</p>
+      <a href="order.html" class="btn btn-bakery btn-lg">Place Your Order</a>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="pt-5 pb-3 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <h5><i class="bi bi-cake2"></i> Sweet Crumbs</h5>
+          <p class="small">Freshly baked cakes, cookies and breads made with love in our home kitchen.</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled small">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="order.html">Place Order</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Contact</h5>
+          <p class="small mb-1"><i class="bi bi-geo-alt"></i> House 12, Street 5, Lahore</p>
+          <p class="small mb-1"><i class="bi bi-telephone"></i> 0300-1234567</p>
+          <p class="small mb-1"><i class="bi bi-envelope"></i> hello@sweetcrumbs.pk</p>
+          <p class="small"><i class="bi bi-clock"></i> Mon - Sat: 10am - 8pm</p>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center small mb-0">&copy; <span id="year"></span> Sweet Crumbs Home Bakery. Web Technologies Project.</p>
+    </div>
+  </footer>
+
+  <!-- Toast message (Add to cart) -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="cartToast" class="toast align-items-center text-bg-success border-0" role="alert">
+      <div class="d-flex">
+        <div class="toast-body"><i class="bi bi-check-circle"></i> <span id="toastMsg"></span></div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="lib/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
